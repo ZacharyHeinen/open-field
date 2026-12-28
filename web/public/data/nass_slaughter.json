@@ -1,0 +1,1198 @@
+{
+  "cattle": [
+    {
+      "year": 2025,
+      "class": "BULLS",
+      "head": 446600,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "BULLS",
+      "head": 490400,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "BULLS",
+      "head": 531500,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "BULLS",
+      "head": 564500,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "BULLS",
+      "head": 543700,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "BULLS",
+      "head": 518400,
+      "source_desc": "CATTLE, BULLS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "CALVES",
+      "head": 146400,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "CALVES",
+      "head": 234800,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "CALVES",
+      "head": 315900,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "CALVES",
+      "head": 391100,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "CALVES",
+      "head": 413500,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "CALVES",
+      "head": 479800,
+      "source_desc": "CATTLE, CALVES - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "CALVES",
+      "head": 124600,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "CALVES",
+      "head": 211900,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "CALVES",
+      "head": 293600,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "CALVES",
+      "head": 369200,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "CALVES",
+      "head": 391400,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "CALVES",
+      "head": 456400,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "CALVES",
+      "head": 118000,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "CALVES",
+      "head": 203400,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "CALVES",
+      "head": 285700,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "CALVES",
+      "head": 362200,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "CALVES",
+      "head": 384000,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "CALVES",
+      "head": 446800,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "CALVES",
+      "head": 6500,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "CALVES",
+      "head": 8500,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "CALVES",
+      "head": 7900,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "CALVES",
+      "head": 7100,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "CALVES",
+      "head": 7400,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "CALVES",
+      "head": 9600,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "CALVES",
+      "head": 21800,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "CALVES",
+      "head": 22900,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "CALVES",
+      "head": 22300,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "CALVES",
+      "head": 21900,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "CALVES",
+      "head": 22100,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "CALVES",
+      "head": 23400,
+      "source_desc": "CATTLE, CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "COWS",
+      "head": 4992500,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "COWS",
+      "head": 5580300,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "COWS",
+      "head": 6592300,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "COWS",
+      "head": 6998900,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "COWS",
+      "head": 6668400,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "COWS",
+      "head": 6331400,
+      "source_desc": "CATTLE, COWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "COWS, (EXCL MILK)",
+      "head": 2351100,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "COWS, (EXCL MILK)",
+      "head": 2854800,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "COWS, (EXCL MILK)",
+      "head": 3516300,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "COWS, (EXCL MILK)",
+      "head": 3951600,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "COWS, (EXCL MILK)",
+      "head": 3562000,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "COWS, (EXCL MILK)",
+      "head": 3267900,
+      "source_desc": "CATTLE, COWS, (EXCL MILK), SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "COWS, MILK",
+      "head": 2641400,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "COWS, MILK",
+      "head": 2725500,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "COWS, MILK",
+      "head": 3076000,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "COWS, MILK",
+      "head": 3047300,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "COWS, MILK",
+      "head": 3106400,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "COWS, MILK",
+      "head": 3063500,
+      "source_desc": "CATTLE, COWS, MILK, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "GE 500 LBS",
+      "head": 29888800,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "GE 500 LBS",
+      "head": 31922100,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "GE 500 LBS",
+      "head": 32938900,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "GE 500 LBS",
+      "head": 34420800,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "GE 500 LBS",
+      "head": 33946600,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "GE 500 LBS",
+      "head": 32885300,
+      "source_desc": "CATTLE, GE 500 LBS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "GE 500 LBS",
+      "head": 29795300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "GE 500 LBS",
+      "head": 31829800,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "GE 500 LBS",
+      "head": 32843800,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "GE 500 LBS",
+      "head": 34325300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "GE 500 LBS",
+      "head": 33850300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "GE 500 LBS",
+      "head": 32785700,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "GE 500 LBS",
+      "head": 29252000,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "GE 500 LBS",
+      "head": 31258200,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "GE 500 LBS",
+      "head": 32232900,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "GE 500 LBS",
+      "head": 33666400,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "GE 500 LBS",
+      "head": 33184400,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "GE 500 LBS",
+      "head": 32151500,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "GE 500 LBS",
+      "head": 543300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "GE 500 LBS",
+      "head": 571600,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "GE 500 LBS",
+      "head": 610900,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "GE 500 LBS",
+      "head": 658900,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "GE 500 LBS",
+      "head": 665900,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "GE 500 LBS",
+      "head": 634200,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "GE 500 LBS",
+      "head": 93500,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "GE 500 LBS",
+      "head": 92300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "GE 500 LBS",
+      "head": 95100,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "GE 500 LBS",
+      "head": 95500,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "GE 500 LBS",
+      "head": 96300,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "GE 500 LBS",
+      "head": 99600,
+      "source_desc": "CATTLE, GE 500 LBS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "HEIFERS",
+      "head": 9277200,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "HEIFERS",
+      "head": 10003500,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "HEIFERS",
+      "head": 10033600,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "HEIFERS",
+      "head": 10292000,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "HEIFERS",
+      "head": 9825000,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "HEIFERS",
+      "head": 9445400,
+      "source_desc": "CATTLE, HEIFERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "INCL CALVES",
+      "head": 115300,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "INCL CALVES",
+      "head": 115200,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "INCL CALVES",
+      "head": 117400,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "INCL CALVES",
+      "head": 117400,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "INCL CALVES",
+      "head": 118400,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "INCL CALVES",
+      "head": 123000,
+      "source_desc": "CATTLE, INCL CALVES, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "STEERS",
+      "head": 14535800,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "STEERS",
+      "head": 15184100,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "STEERS",
+      "head": 15075500,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "STEERS",
+      "head": 15811000,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "STEERS",
+      "head": 16147300,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "STEERS",
+      "head": 15856300,
+      "source_desc": "CATTLE, STEERS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    }
+  ],
+  "hogs": [
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 128279900,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 129746400,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 128047400,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 125400200,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 129062400,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 131639000,
+      "source_desc": "HOGS - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 128201100,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 129670300,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 127971100,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 125321700,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 128985900,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 131563000,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 127630700,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 129052700,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 127334100,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 124673600,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 128287800,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 130782200,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 570400,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 617700,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 637000,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 648100,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 698100,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 780800,
+      "source_desc": "HOGS, SLAUGHTER, COMMERCIAL, NFI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 78800,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 76100,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 76300,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 78500,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 76500,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 76000,
+      "source_desc": "HOGS, SLAUGHTER, ON FARM - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "BARROWS & GILTS",
+      "head": 124406400,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "BARROWS & GILTS",
+      "head": 125617600,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "BARROWS & GILTS",
+      "head": 123845700,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "BARROWS & GILTS",
+      "head": 121314000,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "BARROWS & GILTS",
+      "head": 124861100,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "BARROWS & GILTS",
+      "head": 127149600,
+      "source_desc": "HOGS, BARROWS & GILTS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "BOARS",
+      "head": 248700,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "BOARS",
+      "head": 287000,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "BOARS",
+      "head": 304700,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "BOARS",
+      "head": 293000,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "BOARS",
+      "head": 312500,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "BOARS",
+      "head": 311600,
+      "source_desc": "HOGS, BOARS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "SOWS",
+      "head": 2975600,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "SOWS",
+      "head": 3148100,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "SOWS",
+      "head": 3183700,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "SOWS",
+      "head": 3066700,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "SOWS",
+      "head": 3114200,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "SOWS",
+      "head": 3321100,
+      "source_desc": "HOGS, SOWS, SLAUGHTER, COMMERCIAL, FI - SLAUGHTERED, MEASURED IN HEAD"
+    }
+  ],
+  "chickens": [
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 9685410000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 9574528000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 9501611000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 9546222000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 9325584000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 9346660000,
+      "source_desc": "CHICKENS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "MATURE",
+      "head": 105613000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "MATURE",
+      "head": 113785000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "MATURE",
+      "head": 120400000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "MATURE",
+      "head": 115217000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "MATURE",
+      "head": 114695000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "MATURE",
+      "head": 116859000,
+      "source_desc": "CHICKENS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "MATURE, HEAVY",
+      "head": 72736000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "MATURE, HEAVY",
+      "head": 82507000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "MATURE, HEAVY",
+      "head": 86488000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "MATURE, HEAVY",
+      "head": 83275000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "MATURE, HEAVY",
+      "head": 78391000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "MATURE, HEAVY",
+      "head": 82546000,
+      "source_desc": "CHICKENS, MATURE, HEAVY, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "MATURE, LIGHT",
+      "head": 32877000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "MATURE, LIGHT",
+      "head": 31278000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "MATURE, LIGHT",
+      "head": 33912000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "MATURE, LIGHT",
+      "head": 31942000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "MATURE, LIGHT",
+      "head": 36304000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "MATURE, LIGHT",
+      "head": 34313000,
+      "source_desc": "CHICKENS, MATURE, LIGHT, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "YOUNG",
+      "head": 9579797000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "YOUNG",
+      "head": 9460743000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "YOUNG",
+      "head": 9381211000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "YOUNG",
+      "head": 9431005000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "YOUNG",
+      "head": 9210889000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "YOUNG",
+      "head": 9229801000,
+      "source_desc": "CHICKENS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    }
+  ],
+  "turkeys": [
+    {
+      "year": 2025,
+      "class": "ALL CLASSES",
+      "head": 190973000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "ALL CLASSES",
+      "head": 197994000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "ALL CLASSES",
+      "head": 215992000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "ALL CLASSES",
+      "head": 208225000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "ALL CLASSES",
+      "head": 215663000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "ALL CLASSES",
+      "head": 223003000,
+      "source_desc": "TURKEYS, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "MATURE",
+      "head": 1887000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "MATURE",
+      "head": 1845000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "MATURE",
+      "head": 1905000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "MATURE",
+      "head": 1636000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "MATURE",
+      "head": 1726000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "MATURE",
+      "head": 1680000,
+      "source_desc": "TURKEYS, MATURE, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2025,
+      "class": "YOUNG",
+      "head": 189086000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2024,
+      "class": "YOUNG",
+      "head": 196149000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2023,
+      "class": "YOUNG",
+      "head": 214087000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2022,
+      "class": "YOUNG",
+      "head": 206589000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2021,
+      "class": "YOUNG",
+      "head": 213937000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    },
+    {
+      "year": 2020,
+      "class": "YOUNG",
+      "head": 221323000,
+      "source_desc": "TURKEYS, YOUNG, SLAUGHTER, FI - SLAUGHTERED, MEASURED IN HEAD"
+    }
+  ]
+}
